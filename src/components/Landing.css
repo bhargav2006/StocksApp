@@ -1,0 +1,116 @@
+/* Page shell */
+.Landing {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+/* Ticker Container */
+.ticker-container {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+/* Ticker Wrapper */
+.ticker-wrapper {
+  display: flex;
+  animation: scroll 30s linear infinite;
+}
+
+/* Ticker Content */
+.ticker-content {
+  display: flex;
+  flex-shrink: 0;
+}
+
+/* Individual Ticker Items */
+.ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-right: 2rem;
+  white-space: nowrap;
+}
+
+.search-div {
+  flex: 1;
+  padding-bottom: 1.5rem;
+}
+
+.search-panel {
+  text-align: left;
+}
+
+.default-state,
+.results-card {
+  border-radius: 1rem;
+}
+
+.default-state__title {
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+}
+
+.quick-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.quick-pick-btn {
+  border-radius: 999px;
+}
+
+.quote-chart {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.quote-chart__frame,
+.quote-chart__state {
+  min-height: 320px;
+}
+
+.quote-chart__state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px dashed rgba(15, 23, 42, 0.15);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 1rem;
+}
+
+/* Keyframe Animation for Continuous Scrolling */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause animation on hover for better UX */
+.ticker-container:hover .ticker-wrapper {
+  animation-play-state: paused;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ticker-wrapper {
+    animation-duration: 20s;
+  }
+
+  .ticker-item {
+    margin-right: 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .quote-chart__frame,
+  .quote-chart__state {
+    min-height: 280px;
+  }
+}
