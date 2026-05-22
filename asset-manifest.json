@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/StocksApp/static/css/main.800b2fb1.css",
-    "main.js": "/StocksApp/static/js/main.13c67b77.js",
-    "static/js/453.97bc804a.chunk.js": "/StocksApp/static/js/453.97bc804a.chunk.js",
+    "main.css": "/StocksApp/static/css/main.45219d05.css",
+    "main.js": "/StocksApp/static/js/main.287cf07c.js",
+    "static/js/232.c40be09c.chunk.js": "/StocksApp/static/js/232.c40be09c.chunk.js",
     "index.html": "/StocksApp/index.html",
-    "main.800b2fb1.css.map": "/StocksApp/static/css/main.800b2fb1.css.map",
-    "main.13c67b77.js.map": "/StocksApp/static/js/main.13c67b77.js.map",
-    "453.97bc804a.chunk.js.map": "/StocksApp/static/js/453.97bc804a.chunk.js.map"
+    "main.45219d05.css.map": "/StocksApp/static/css/main.45219d05.css.map",
+    "main.287cf07c.js.map": "/StocksApp/static/js/main.287cf07c.js.map",
+    "232.c40be09c.chunk.js.map": "/StocksApp/static/js/232.c40be09c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.800b2fb1.css",
-    "static/js/main.13c67b77.js"
+    "static/css/main.45219d05.css",
+    "static/js/main.287cf07c.js"
   ]
 }
